@@ -4,7 +4,7 @@ As of 2020-10-27 Humans are the most likely entity type to be connected from tra
 
 With this in mind, the initial focus here is on collating queries for useful information on Humans/Persons.
 
-# Persons associated with Cornell with an LCNAF, and lists of their notable and other works. 
+# USE CASE 1: Persons associated with Cornell with an LCNAF, and lists of their notable and other works. 
 
 `WHERE
 {
@@ -17,6 +17,9 @@ With this in mind, the initial focus here is on collating queries for useful inf
 }
 LIMIT 1000
 `
-* TODO figure out optionals and connecting these works with local holdings. The latter will involve some combination of work identifiers and text searching the catalog.
+Notes:
+* TODO figure out optionals.
+* TODO figure out different strategies for getting access to these works; this involve some combination of work identifiers and text searching the catalog, the bento box, and OCLC for ILL.
+* Test how much this actually exposes new works not already described in our existing discovery environment.
 * We can expand the query above to all persons by removing the association with Cornell (wd:Q49115).
 
