@@ -4,13 +4,9 @@ As of 2020-10-27 Humans are the most likely entity type to be connected from tra
 
 With this in mind, the initial focus here is on collating queries for useful information on Humans/Persons.
 
-# Making Connections to Notable Works and other Works for Persons associated with Cornell
+# Persons associated with Cornell with an LCNAF, and lists of their notable and other works. 
 
-SELECT distinct ?p2 ?CornellPerson ?CornellPersonLabel ?NotableWork ?title
-
-# Persons associated with Cornell with an LCNAF, and lists of their notable and other works. TODO figure out optionals and connecting these works with local holdings. The latter will involve some combination of work identifiers and text searching the catalog.
-
-WHERE
+`WHERE
 {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
   ?CornellPerson ?p2 wd:Q49115 .
@@ -20,6 +16,7 @@ WHERE
   ?NotableWork wdt:P1476 ?title .
 }
 LIMIT 1000
-
-We can expand the query above to all persons by removing the association with Cornell (wd:Q49115).
+`
+* TODO figure out optionals and connecting these works with local holdings. The latter will involve some combination of work identifiers and text searching the catalog.
+* We can expand the query above to all persons by removing the association with Cornell (wd:Q49115).
 
