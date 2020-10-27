@@ -25,3 +25,6 @@ Notes:
 * Test how much this actually exposes new works not already described in our existing discovery environment.
 * We can expand the query above to all persons by removing the association with Cornell (wd:Q49115).
 
+# USE CASE 2: Greater context for works, (for works with a history) inception and other dates related to works.
+
+# USE CASE 3: Greater context for works, Award winners. (pleasure reading, like texts, etc.)
